@@ -15,7 +15,7 @@
 ## Everton Gabriel
 
 - [Linkedin](https://github.com/Spatialcaver)
-- [GitHub @spatialcaver](https://github.com/Spatialcaver
+- [GitHub @spatialcaver](https://github.com/Spatialcaver)
 - E-mail
 
 ## Gilmar Adrian
