@@ -1,1 +1,1 @@
-&copy; [Capivair](https://github.com/brazadrian/capivair), All right Reserved. [github.com](https://github.com/brazadrian/capivair). - Github: [Contatos](https://github.com/brazadrian/capivair/wiki/Contatos)
+&copy; [Capivair](https://github.com/brazadrian/capivair) Github: [Contatos](https://github.com/brazadrian/capivair/wiki/Contatos)
