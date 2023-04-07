@@ -9,7 +9,7 @@ O Netlfy permite o deploy de versões prévias, não só do main do repositório
 
 | **branch**      	| ***deploy*** 	|
 |-------------	|--------	|
-| main    	| *[*main*](https://github.com/brazadrian/capivair/tree/main)*     	|
-| estetica    	| *[*estetica*](https://github.com/brazadrian/capivair/tree/estetica)*     	|
-| dados-e-api 	| *[*dados-e-api*](https://github.com/brazadrian/capivair/tree/dados-e-api)*	|
-| teste       	| *[*teste*](https://github.com/brazadrian/capivair/tree/teste)*       	|
+| [main](https://github.com/brazadrian/capivair/tree/main)    	                | _main_     	|
+| [estetica](https://github.com/brazadrian/capivair/tree/estetica)        	| _estetica_     	|
+| [dados-e-api](https://github.com/brazadrian/capivair/tree/dados-e-api) 	| _dados-e-api_	|
+| [teste](https://github.com/brazadrian/capivair/tree/teste)           	        | _teste_       	|
