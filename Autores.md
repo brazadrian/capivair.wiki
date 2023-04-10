@@ -22,7 +22,7 @@
 
 - [Linkedin](https://www.linkedin.com/in/brazadrian/)
 - [GitHub @brazadrian](https://github.com/brazadrian)
-- E-mail
+- [E-mail](mailto:gilmaradrian127@gmail.com)
 
 ## Quézia Cassiano
 
