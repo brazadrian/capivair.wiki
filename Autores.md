@@ -3,13 +3,13 @@
 ## Ayrton Maia
 
 - [Linkedin](https://www.linkedin.com/in/ayrton-maia-404489228/)
-- [GitHub](https://github.com/AyrtonMaia0)
+- [GitHub @AyrtonMaia0](https://github.com/AyrtonMaia0)
 - E-mail
 
 ## Erika Santos
 
 - [Linkedin](https://www.linkedin.com/in/erikavbsantos/)
-- [GitHub](https://github.com/ErikavbSantos)
+- [GitHub @ErikavbSantos](https://github.com/ErikavbSantos)
 - E-mail
 
 ## Everton Gabriel
@@ -21,29 +21,29 @@
 ## Gilmar Adrian
 
 - [Linkedin](https://www.linkedin.com/in/brazadrian/)
-- [GitHub](https://github.com/brazadrian)
+- [GitHub @brazadrian](https://github.com/brazadrian)
 - E-mail
 
 ## Quézia Cassiano
 
 - [Linkedin](https://www.linkedin.com/in/queziacssilva/)
-- [GitHub](https://github.com/quezia-cassiano)
+- [GitHub @quezia-cassiano](https://github.com/quezia-cassiano)
 - E-mail
 
 ## Karolayne Silva
 
 - [Linkedin](https://www.linkedin.com/in/karolayne-silvas/)
-- [GitHub](https://github.com/Karolayne-silva)
+- [GitHub @Karolayne-silva](https://github.com/Karolayne-silva)
 - E-mail
 
 ## Livia Vitória
 
 - [Linkedin](https://www.linkedin.com/in/l%C3%ADvia-vit%C3%B3ria-6a5771230/)
-- [GitHub](https://github.com/ViviSGG)
+- [GitHub @ViviSGG](https://github.com/ViviSGG)
 - E-mail
 
 ## Maiara Meneses
 
 - [Linkedin](https://www.linkedin.com/in/wildestmaii/)
-- [GitHub](https://github.com/wildestmaii)
+- [GitHub @wildestmaii](https://github.com/wildestmaii)
 - E-mail
