@@ -1,1 +1,1 @@
-&copy; [Capivair](https://github.com/brazadrian/capivair) Github: [Autores](https://github.com/brazadrian/capivair/wiki/Autores)
+[Capivair](https://github.com/brazadrian/capivair) &copy; [Autores](https://github.com/brazadrian/capivair/wiki/Autores)
