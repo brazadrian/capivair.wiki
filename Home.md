@@ -9,6 +9,3 @@ A ideia do projeto deu-se a partir de uma atividade da cadeira de Projeto Integr
 Nesta primeira etapa o projeto tem como objetivos a realização do protótipo e a criação de uma aplicação PWA para apresentação e avaliação do projeto.
 
 Numa segunda etapa, nosso objetivo será o desenvolvimento dessa plataforma nativamente em mobile (Android e/ou IOS), usando tecnologias como Kotlin, Flutter ou React Native.
-
-## Sumário
-[Autores](../autores.md)
