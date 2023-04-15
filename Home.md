@@ -10,5 +10,3 @@ Nesta primeira etapa o projeto tem como objetivos a realização do protótipo e
 
 Numa segunda etapa, nosso objetivo será o desenvolvimento dessa plataforma para plataforma mobile de forma nativa (Android ou IOS), fazendo uso de tecnologias como kotlin, flutter, e React Native. 
 
-## Quem está desenvolvendo?
-
