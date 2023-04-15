@@ -24,19 +24,19 @@
 - [GitHub @brazadrian](https://github.com/brazadrian)
 - [E-mail](mailto:gilmaradrian127@gmail.com)
 
-## <pre><img src="https://media.licdn.com/dms/image/C4E03AQEIDBUQHKvnIQ/profile-displayphoto-shrink_400_400/0/1653488356920?e=1685577600&v=beta&t=wVJMnRqlaYBPN82b3SsussxNZ2_4tkdVjr-nur0l4eI" width="100px;" alt="adicionemDescricao"/>  Quézia Cassiano - Product Owner</pre>
+## <pre><img src="https://media.licdn.com/dms/image/C4E03AQEIDBUQHKvnIQ/profile-displayphoto-shrink_400_400/0/1653488356920?e=1685577600&v=beta&t=wVJMnRqlaYBPN82b3SsussxNZ2_4tkdVjr-nur0l4eI" width="100px;" alt="adicionemDescricao"/>    Quézia Cassiano - Product Owner</pre>
 
 - [Linkedin](https://www.linkedin.com/in/queziacssilva/)
 - [GitHub @quezia-cassiano](https://github.com/quezia-cassiano)
 - [E-mail](mailto:quezia.c.s.silva@gmail.com)
 
-## <pre><img src="https://avatars.githubusercontent.com/u/96891482?v=4" width="100px;" alt="adicionemDescricao"/> Karolayne Silva - Desenvolvedora / Tester</pre> 
+## <pre><img src="https://avatars.githubusercontent.com/u/96891482?v=4" width="100px;" alt="adicionemDescricao"/>   Karolayne Silva - Desenvolvedora / Tester</pre> 
 
 - [Linkedin](https://www.linkedin.com/in/karolayne-silvas/)
 - [GitHub @Karolayne-silva](https://github.com/Karolayne-silva)
 - [E-mail](mailto:karolaynessantoscontato@gmail.com)
 
-## <pre> <img src="https://avatars.githubusercontent.com/u/114452531?v=4" width="100px;" alt="adicionemDescricao"/> Livia Vitória - UX/UI Designer</pre>
+## <pre> <img src="https://avatars.githubusercontent.com/u/114452531?v=4" width="100px;" alt="adicionemDescricao"/>   Livia Vitória - UX/UI Designer</pre>
 
 - [Linkedin](https://www.linkedin.com/in/l%C3%ADvia-vit%C3%B3ria-6a5771230/)
 - [GitHub @ViviSGG](https://github.com/ViviSGG)
