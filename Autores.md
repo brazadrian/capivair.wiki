@@ -6,7 +6,7 @@
 - [GitHub @AyrtonMaia0](https://github.com/AyrtonMaia0)
 - [E-mail](mailto:ayrton.maia0@gmail.com)
 
-## <pre><img src="https://media.licdn.com/dms/image/D4D03AQHu3JFCnRsfbQ/profile-displayphoto-shrink_400_400/0/1680357124836?e=1685577600&v=beta&t=ywU3bXAsEvXyuek0pBeH6jKbJjjVgzLGF3a9kVy4p4k" width="100px;" alt="adicionemDescricao"/>  Erika Santos - UX/UI Designer></pre>
+## <pre><img src="https://media.licdn.com/dms/image/D4D03AQHu3JFCnRsfbQ/profile-displayphoto-shrink_400_400/0/1680357124836?e=1685577600&v=beta&t=ywU3bXAsEvXyuek0pBeH6jKbJjjVgzLGF3a9kVy4p4k" width="100px;" alt="adicionemDescricao"/>  Erika Santos - UX/UI Designer</pre>
 
 - [Linkedin](https://www.linkedin.com/in/erikavbsantos/)
 - [GitHub @ErikavbSantos](https://github.com/ErikavbSantos)
